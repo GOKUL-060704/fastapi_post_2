@@ -1,0 +1,16 @@
+[project]
+name = "fastapi-post1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "bcrypt==4.0.1",
+    "fastapi[standard]>=0.136.1",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg2>=2.9.12",
+    "pydantic-settings>=2.14.1",
+    "python-dotenv>=1.2.2",
+    "python-jose[cryptography]>=3.5.0",
+    "sqlalchemy>=2.0.49",
+]
